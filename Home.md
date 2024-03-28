@@ -6,11 +6,11 @@ Welcome to the OnmyojiAutoScript-Asia wiki!
 
 日常任务
 
-[❓][✔ runhey]琐事一遍：每日一抽、寮祈愿、好友友情点、商店签到
+[✔][✔ runhey]琐事一遍：每日一抽✔、寮祈愿[沒人做]、好友友情点✔、商店签到✔
 
-[❓][✔ runhey]悬赏封印
+[❓][✔ runhey]悬赏封印：因OCR問題，只能打探索清單前面兩個
 
-[❓][✔ runhey]宠物：其乐融融、饕餮大餐、放置食材
+[❓][✔ runhey]宠物：其乐融融[✔]、饕餮大餐[❓] 做到這裡會卡在取得獎勵、放置食材[❓]:沒做
 
 [❓][✔ runhey]金币妖怪
 
@@ -18,15 +18,13 @@ Welcome to the OnmyojiAutoScript-Asia wiki!
 
 [❓][✔ runhey]年兽
 
-[❓][❓] 师徒守护
-
-[❓][✔ runhey]花合战
+[✔][✔ runhey]花合战
 
 [❓][✔ runhey]式神委派
 
-[❓][✔ runhey]地狱鬼王
+[✔][✔ runhey]地狱鬼王：每日打3熱門[✔] ，預計加入打一個極懸賞[❓]
 
-[❓][✔ runhey]封魔之时
+[❓][✔ runhey]封魔之时：密信，因繁簡問題都會答錯。
 
 [❓][✔ runhey]御魂整理：（每天清一清不溢出）
 
@@ -50,15 +48,15 @@ Welcome to the OnmyojiAutoScript-Asia wiki!
 
 阴阳寮
 
-[❓][✔ runhey]结界挂卡
+[✔][✔ runhey]结界挂卡
 
-[❓][✔ runhey]结界蹭卡
+[✔][✔ runhey]结界蹭卡
 
-[❓][✔ runhey]结界突破
+[✔][✔ runhey]结界突破
 
-[❓][✔ TripleEarth & endlesswxk]寮突破
+[✔][✔ TripleEarth & endlesswxk]寮突破
 
-[❓][✔ runhey]狩猎战（麒麟/阴界之门）
+[❓][✔ runhey]狩猎战（麒麟[329卡結算]/阴界之门[❓]）
 
 道馆
 
